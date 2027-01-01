@@ -1,0 +1,10 @@
+{
+  "name": "match3-cocos",
+  "uuid": "f044fba8-5d46-49ff-96ba-1447205da595",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "scripts": {
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"tests/**/*.test.ts\""
+  }
+}
